@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Jarvis</title>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#01060c" />
+    <link rel="manifest" href="/app.webmanifest" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+    <link rel="icon" href="/icon.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body data-state="loading">
+    <div id="orb" aria-hidden="true"><canvas></canvas></div>
+    <header>
+      <h1>Jarvis</h1>
+      <p id="status" role="status">Connecting</p>
+    </header>
+
+    <main>
+      <div id="words" aria-live="polite"><p id="you"></p><p id="him"></p></div>
+    </main>
+
+    <section id="ask" hidden aria-labelledby="ask-title">
+      <h2 id="ask-title"></h2>
+      <p id="ask-site"></p>
+      <dl id="ask-rows"></dl>
+      <p id="ask-said"></p>
+      <div class="pair">
+        <button id="no" type="button">No</button>
+        <button id="yes" type="button">Yes</button>
+      </div>
+    </section>
+
+    <form id="code" hidden>
+      <label id="code-why" for="pin">Enter your code</label>
+      <input id="pin" type="password" inputmode="numeric" autocomplete="off" pattern="[0-9]*" maxlength="10" />
+      <button type="submit">Continue</button>
+    </form>
+
+    <section id="lesson" hidden aria-live="polite">
+      <p id="lesson-n"></p>
+      <p id="lesson-how"></p>
+      <p id="lesson-text"></p>
+      <p id="lesson-note"></p>
+      <div class="pair">
+        <button id="lesson-stop" type="button">Stop</button>
+        <button id="lesson-skip" type="button">Skip</button>
+      </div>
+    </section>
+
+    <button id="teach" type="button" hidden>Teach Jarvis your voice</button>
+
+    <footer>
+      <button id="mute" type="button" aria-pressed="false" hidden>Mute</button>
+      <button id="call" type="button" hidden>Call</button>
+      <button id="end" type="button" hidden>End</button>
+    </footer>
+  </body>
+</html>

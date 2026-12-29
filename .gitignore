@@ -1,0 +1,10 @@
+# Private: never upload these
+/Jarvis Mindmap/
+/personal data/
+.env
+.env.*
+!.env.example
+*.key
+
+.DS_Store
+node_modules/
